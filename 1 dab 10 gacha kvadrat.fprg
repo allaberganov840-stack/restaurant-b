@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1 dab 10 gacha kvadrat"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 05:34:29 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLThDTUpFOEs7MjAyNi0xMi0xNjswNTozMzoyNSBUSzsyNjYw"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLThDTUpFOEs7MjAyNi0xMi0xNjswNTozNDoyOSBUSzsxOzI3NzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="10" end="10" direction="inc" step="1">
+                <output expression="i * i" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
